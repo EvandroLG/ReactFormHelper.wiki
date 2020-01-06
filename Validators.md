@@ -1,3 +1,5 @@
+Validators are generic functions to help you make validations in the form fields.
+
 # Validators
 - `isEmailValid(value: string): boolean`
 Checks if value has a valid e-mail format.
