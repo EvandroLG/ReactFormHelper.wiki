@@ -4,8 +4,7 @@ An easy-to-use React hook for making simple to build forms in React.
 ```js
 import React from 'react';
 import PropTypes from 'prop-types';
-import {
-  useForm,
+import useForm, {
   isEmailValid,
   isPasswordValid,
 } from '@evandrolg/react-form-helper';
